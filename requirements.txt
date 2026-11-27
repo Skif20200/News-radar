@@ -1,0 +1,7 @@
+streamlit
+requests
+pandas
+transformers
+torch
+sentencepiece
+tiktoken
